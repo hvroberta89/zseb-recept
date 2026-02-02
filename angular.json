@@ -31,7 +31,8 @@
             "outputMode": "server",
             "outputPath": {
               "base": "dist/zseb-recept",
-              "browser": ""
+              "browser": "browser",
+              "server": "server"
             },
             "ssr": {
               "entry": "src/server.ts"
